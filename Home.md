@@ -1,6 +1,6 @@
 Welcome to the Proyecto-Integrador---MODULO-FULL-STACK wiki!<b>
 
-#paso a paso del proyecto:
+# paso a paso del proyecto:
 
 Este proyecto se organizó a partir de la comunicación de todos los integrantes acordamos los días martes y jueves charlar por videollamada sobre las tareas que realizaría cada integrante del grupo además de eso se habló por vía WhatsApp sobre los avances de cada integrante del grupo.
 
