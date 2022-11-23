@@ -6,4 +6,6 @@ Este proyecto se organizó a partir de la comunicación de todos los integrantes
 
 Primeramente, pensamos sobre el tema que iba a tratar la página web y hacía que publico iba dirigida después de debatir nos quedamos con la idea de una página de viajes donde la gente pueda ver hacia donde quiere ir y su próximo destino por recorrer. 
 
-En nuestra pagina ISPC viajes buscamos que las personas disfruten de viajar a lugares que antes no conocían.
+En nuestra página ISPC viajes buscamos que las personas disfruten de viajar a lugares que antes no conocían.
+
+se crearon primeramente el mapa de cómo iba a ser el sitio y el modelo entidad relación, luego se registraron los requerimientos mediante la documentación iEEE830
